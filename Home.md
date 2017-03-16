@@ -65,16 +65,27 @@ Above is the schematic for the circuit.  The rovershield has pins on the bottom 
 
 ![](https://github.com/collingardner/RoverProject/blob/master/FullSizeRender%20(4).jpg?raw=true)
 # The Code
-##Setting up
-Used the code from the controller example codefrom Adafruit.  This provided a great skelaton that had to be edited and configured correctly for my bluetooth chip.  To the pins for the bluetooth chip, I had to do it in the BluefruitConig.h file that came with controller example code.  In this I had to change the pins to be set to the pins I wired them to on my rover.  
+## Setting up
+Used the code from the controller example codefrom Adafruit.  This provided a great skelaton that had to be edited and configured correctly for my bluetooth chip.  To the pins for the bluetooth chip, I had to do it in the BluefruitConfig.h file that came with controller example code.  In this I had to change the pins to be set to the pins I wired them to on my rover.  Below is the code the pin setup in the BluefruitConfig.h file
 ##Pin Assignments
-
 Above is the code for the pin assignments for the Ultrasonic Sensor and Rover shield.  The 
+
+
 
 ## Traveling Methods
 The code below is for the rover traveling methods.  I used the code from the BasicRoverCode.ino file.  This file only had the forward function in it.  From the forward function, I was able to figure out functions for turning left, turning right, reverse, and stop.  All functions take in the char variables of leftspeed and rightspeed when they are called.  Both variable are initialized with a value of 255.  The forward method writes the speed of the left motor pin with leftspeed, and the right motor pin with rightspeed.  Then the left direction and right direction pin was written to low since that input makes both of the tracks rotate forward.  The reverse, turnLeft, and turnRight also all write the speed of the left motor pin with leftspeed, and the right motor pin with rightspeed.  The reverse function then sets the left and right direction pins to high, the method that makes the tracks go in reverse.  The turnLeft function rights the left direction pin to high, while right direction pin is set to low.  This makes the left track rotate backwards, and the right track rotating forward, causing the rover to turn left.  The turnRight function does the opposite.  It sets the left direction pin to low and the right direction pin to . This turns the left track forward, and the right track backwards, turning the rover left.  The stop function sets both the left and right motor pins to low.  This makes the tracks note move, therefore the direction pins do not need to be set.  The collisionStop function does the same thing, it also gives a delay of 10 seconds the delay(10000) function does this and will print to the UART mode in the phone application that a Collision was avoided, and tells the user the instructions on how to get it moving again.  This time delay is used to give the message enough time to be transmitted through the phone, and the user enough time to open the UART mode on the phone.
 
+** Distance Calculation
 
+** Self Driving Button
+The below was for the bluetooth buttons.  The control example provided the if statement with the packetbuffer as a conditional.  With these, the button number and if it was pressed or not were able to be saved as integers and booleans respectively.  I then added a series of conditionals to make the actions happen with each of the button presses.  The first button that had to be checked for was button 3.  Button 3 lets the user control if the vehicle is self driving or not.  When pressed the rover goes into self driving mode.  Then a boolean called self driving is initialized as true.  Then a while loop is used, with the boolean of as a conditional.    
 
+** Speed Control Buttons
+
+Above is the code for the bluetooth button presses that control the rover's speed. After the if for button 3, there is else if's for buttons 1 and 2.  These buttons will change the variables leftspeed and right speed between 200 and 255.  If the user presses button 1, the rover's speed is in low mode.  It will stay in that mode until button 2 is pressed which returns the rover's speed to high, which is 255.  The rover's speed is initialized as high at the start of the program.  
+
+** Movement Control Buttons
+
+Above is the code for the bluetooth directional buttons.  Button 5 is the up arrow that calls the forward function with both the left and right speed being parameters. Button 7 is the left arrow that calls the turnLeft function.  Button 8 is right arrow key that calls the turnRight function.  Button 6 is the down arrow that calls the reverse function.  If no buttons are pressed then the stop function is called. This just leaves the rover at rest if no buttons are pressed, and it has not been initiated into self driving mode. 
 
 # The Results
