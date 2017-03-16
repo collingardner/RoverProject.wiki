@@ -1,6 +1,7 @@
 
 ***
-* Welcome to the RoverProject wiki!
+# Bluetooth Controlled and Self Driving Rover
+
 # The Plan
 ## Overview
 The goal for this project was to build a bluetooth controlled rover that also has a self driving feature.  The rover is powered by an Arduino Uno.  The Arduino Uno was interfaced with a bluetooth chip and an ultrasonic sensor. Arduino Language was used to program the vehicle.  
