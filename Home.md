@@ -131,11 +131,11 @@ I was able to successfully make a bluetooth controlled rover that had a mode whe
 ***
 
 # Sources
-The [controller.ino](https://github.com/collingardner/RoverProject/blob/master/OriginalLibaries/controller.ino) code example was borrowed from [Adafruit's](https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/controller) website. Accessed on March 11th 2017.
+The [controller.ino](https://github.com/collingardner/RoverProject/blob/master/OriginalLibaries/controller.ino) code example was borrowed from [Adafruit's](https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/controller) website.  This determined what button presses where occurring from the Adafruit IOS app. Accessed on March 11th 2017.
 
-The [BasicRoverCode.ino](https://github.com/collingardner/RoverProject/blob/master/OriginalLibaries/BasicRoverCode.ino) code came from the [DF RobotShop](http://www.robotshop.com/media/files/pdf/dfrobotshop-rover-shield-user-guide.pdf) rover shied instruction set.  Accessed on March 4th 2017.
+The [BasicRoverCode.ino](https://github.com/collingardner/RoverProject/blob/master/OriginalLibaries/BasicRoverCode.ino) code came from the [DF RobotShop](http://www.robotshop.com/media/files/pdf/dfrobotshop-rover-shield-user-guide.pdf) rover shied instruction set.  This just consisted of the Rover being able to drive forward at a constant speed.  Accessed on March 4th 2017.
 
-The [ultrasonic.ino]( https://github.com/collingardner/RoverProject/blob/master/OriginalLibaries/ultrasonic.ino) sensor code was from [Arduino's](http://playground.arduino.cc/Main/UltrasonicSensor) NewPing library. Accessed on March 10th 2017.
+The [ultrasonic.ino]( https://github.com/collingardner/RoverProject/blob/master/OriginalLibaries/ultrasonic.ino) sensor code was from [Arduino's](http://playground.arduino.cc/Main/UltrasonicSensor) NewPing library.  This calculates how far away an object is. Accessed on March 10th 2017.
 
 ***
 
