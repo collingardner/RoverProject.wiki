@@ -13,16 +13,16 @@ The goal for this project was to build a bluetooth controlled rover that also ha
 * Cost: $17.50
 * Operates at 5V
 * 6 pins
-* VIN: for power supply
-* GND: The common GND pin for power and logic
-* TXO: This is the UART Transmit pin out of the breakout
-* RXI: This is the UART Receive pint into the breakout
-* CTS: Clear to Send hardware flow control pin into the breakout.  This pin is used to send dtat back the microcontroller over the TXO pin
-* RTS: Read to Send flow control pin out of the module
-* MOD: Mode selection. The Bluefruit has two modes Command and Data.  This project only has the chip in command mode
-* DFU:  This is for the firmware update of the chip.  This project does not use this ping
-
+* VIN: for power supply. Connected to 5V pin on the Arduino Board
+* GND: The common GND pin for power and logic.  Connected to GND pin on the Arduino Board
+* TXO: This is the UART Transmit pin out of the breakout. Connected to Pin 11 on the Arduino Board. 
+* RXI: This is the UART Receive pint into the breakout. Connected to Pin 10 on the Arduino Board.
+* CTS: Clear to Send hardware flow control pin into the breakout. Connected to Pin 12 on the Arduino Board.  This pin is used to send dtat back the microcontroller over the TXO pin
+* RTS: Read to Send flow control pin out of the module. Connected to Pin 4 on the Arduino Board.
+* MOD: Mode selection. The Bluefruit has two modes Command and Data. Connected to Pin 13 on the Arduino Board. This project only has the chip in command mode
+* DFU:  This is for the firmware update of the chip.  This project does not use this pin
 * IOS and Andriod apps to use with it
+
 # The Circuit
 
 # The Code
