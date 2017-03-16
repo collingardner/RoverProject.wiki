@@ -65,5 +65,7 @@ Above is the schematic for the circuit.  The rovershield has pins on the bottom 
 
 ![](https://github.com/collingardner/RoverProject/blob/master/FullSizeRender%20(4).jpg?raw=true)
 # The Code
+## Traveling Methods
+The following code is the rover traveling methods.  I used the code from the 
 
 # The Results
