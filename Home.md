@@ -1,3 +1,5 @@
+
+***
 * Welcome to the RoverProject wiki!
 # The Plan
 ## Overview
@@ -10,7 +12,7 @@ The goal for this project was to build a bluetooth controlled rover that also ha
 * Cost: $17.50
 * Operates at 5V
 * 6 pins
-          * VIN: for power supply
+          ** VIN: for power supply
           * GND: The common GND pin for power and logic
           * TXO: This is the UART Transmit pin out of the breakout
           * RXI: This is the UART Receive pint into the breakout
