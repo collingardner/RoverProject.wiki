@@ -23,7 +23,12 @@ The goal for this project was to build a bluetooth controlled rover that also ha
 * DFU:  This is for the firmware update of the chip.  This project does not use this pin
 * IOS and Andriod apps to use with it
 This chip is used in the project to get the users input for the controls.  The Adafruit IOS app is used to get the users input.  I used code from the controller library in my module.  This helped to easily interface the bluetooth chip to the Arduino.  The code borrowed sets up the chip with the Arduino, and allows devices to detect it and connect with it.  Once connected, I use the portion of the controller code that waits for the packets to be sent from the application via the Controller mode in the app.  This allows the rover to be driving, speeds to be changed, and set it into self driving mode  I also borrowed some code from the bleuart_cmdmode libary.  With this, I was able to send messages to the device connected to the bluetooth chip when the device was using the UART mode of the application.  This gives the user feedback on why the vehicle stopped. Notifying them they avoided a collision, and what the controls are to continue operating it. 
+
+![](https://github.com/collingardner/RoverProject/blob/master/bluetoothschematic.png?raw=true)
+***
+
 ## **HC-SRO4 Ultrasonic Ranging Sensor**
+![](https://github.com/collingardner/RoverProject/blob/master/HC-SR04-Ultrasonic-Sensor.jpg?raw=true)
 * Cost: $2.99
 * Created by: Banana Robotics
 * Operates at 5V
@@ -35,7 +40,12 @@ This chip is used in the project to get the users input for the controls.  The A
 * Echo- The signal that receives the returned radio wave from the sensor after it is deflected from an object. Connected to Pin 3 on the Arduino board
 * Trig -The signal that sends out the radio wave from the sensor. Connected to Pin 2 on the Arduino board 
 This chip is used in the project to detect objects for object collision.  It operates when the vehicle is in selfdriving mode, after the user has pressed button 3 in the controller mode of the app.  If an object is detected within 10 cm in front of the rover, it tells the rovershield to stop.  The chip works by sending a radio wave from one of the sensors on front of it, and then other senso waits for the radio wave to be deflected.  A calculation is then done to determine the distance of the objects in cm.   I used and modified some code from a libary to use the sensor in my project. 
+
+![](https://github.com/collingardner/RoverProject/blob/master/ultrasonic%20sensor%20sch.png?raw=true)
+***
+
 ## **DFRobotShop Rover Mobile Robot Shield**
+![](https://github.com/collingardner/RoverProject/blob/master/rovershield.jpg?raw=true)
 * Created by: Robotshop
 * Cost: $34.99
 * Includes on board 3.7V Lipo charger, On/Off Switch, XBee headers, IR receiver
