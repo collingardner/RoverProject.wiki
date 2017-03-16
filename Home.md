@@ -122,8 +122,15 @@ Above is the code for the bluetooth button presses that control the rover's spee
 
 Above is the code for the bluetooth directional buttons.  Button 5 is the up arrow that calls the forward function with both the left and right speed being parameters. Button 7 is the left arrow that calls the turnLeft function.  Button 8 is right arrow key that calls the turnRight function.  Button 6 is the down arrow that calls the reverse function.  If no buttons are pressed then the stop function is called. This just leaves the rover at rest if no buttons are pressed, and it has not been initiated into self driving mode. 
 
-# The Results
+***
 
+# The Results
+I was able to successfully make a bluetooth controlled rover that had a mode where it could self drive itself.  It was controlled by Adafruit's IOS app.  The self driven only was able to go straight, but I used the ultrasonic sensor to detect collisions and stop the rover before a collision happened. The user would then be notified via message over the app and regains control of the vehicle.  Overall, in the future I would like to improve the self driving mode to be able to turn and navigate around objects on its own.  Below is a link to the video of the rover in action.
+
+***
+
+# Sources
+The controller code example was borrowed from Adafruit's website. 
 ***
 
 ***
