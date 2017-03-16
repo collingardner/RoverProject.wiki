@@ -130,7 +130,11 @@ I was able to successfully make a bluetooth controlled rover that had a mode whe
 ***
 
 # Sources
-The controller code example was borrowed from Adafruit's website. 
+The controller code example was borrowed from Adafruit's website. (https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/controller)
+The basicrover code came from the DF RobotShop rover shied instruction set (http://www.robotshop.com/media/files/pdf/dfrobotshop-rover-shield-user-guide.pdf)
+
+
+
 ***
 
 ***
