@@ -1,6 +1,9 @@
 
 ***
 # Bluetooth Controlled and Self Driving Rover
+![](https://github.com/collingardner/RoverProject/blob/master/Pictures/Rover.jpg?raw=true)
+
+***
 
 # The Plan
 ## Overview
