@@ -7,7 +7,7 @@ The goal for this project was to build a bluetooth controlled rover that also ha
 ## Detailed Description
  The bluetooth chip enabled the rover to remote controlled by users from their phones via app.  The ultrasonic sensor was used for object detection and avoiding collisions.  Users can drive the rover, and also press a button that allows the rover to drive forward on its own until it gets close to an object, stopping itself, and notifying the user they need to take back over the controls to get the vehicle out of trouble.  A rover kit was used to create the vehicle. This included a roversheild to operate the 2 tracks that were powered by 2 DC motors.  The kit also consisted of a chasis and base that housed the Arduino.  The coded module was created using the bluetooth module that came from Adafruit's Libaries.  Then some components of an ultrasonic libary were added to my code.  Finally, I took a basic module from DFRobotshop that the rovershield used that only allowed it to drive straight.  From this, I created  reverse, stop, turnLeft, forward, and turnRight functions.  The vehicle is controlled through Adafruit's Bluefruit LE Connect application run through IOS or Andriod devices, and uses the controller application to interact with the sketch.  In this there is a set of cardinal arrows, and buttons 1 - 4.  The user can use the arrows to manually drive the rover.  Buttons 1 and 2 allow the user to either set the speed in low or high mode respectivly.  The default speed is high.  Button 3 sets the rover in self driving mode.  In this mode, the rover drives forward, and the ultrasonic sensor is run.  If the ultrasonic sensor is detects an object with 10 cm in front of the rover, it stops the vehicles motion.  Then in the UART part of Adafruit's Bluefruit LE Connect application, a message is sent to the user from the bluetooth chip, notifying them of a collision avoided. Then it messages them that they have to take back control of the vehicle and remove it from any potential danger before they can set it in self driving mode again.  
 # The Chips
-**Bluefruit LE UART Friend**
+## **Bluefruit LE UART Friend**
 ![](https://github.com/collingardner/RoverProject/blob/master/bluetoothchip.jpg?raw=true)
 * Created by: Adafruit
 * Cost: $17.50
@@ -22,7 +22,8 @@ The goal for this project was to build a bluetooth controlled rover that also ha
 * MOD: Mode selection. The Bluefruit has two modes Command and Data. Connected to Pin 13 on the Arduino Board. This project only has the chip in command mode
 * DFU:  This is for the firmware update of the chip.  This project does not use this pin
 * IOS and Andriod apps to use with it
-
+This chip is used in the project to get the users input for the controls.  The Adafruit IOS app is used to get the users input.  I used code from the controller library in my module.  This helped to easily interface the bluetooth chip to the Arduino.  The code borrowed sets up the chip with the Arduino, and allows devices to detect it and connect with it.  Once connected, I use the portion of the controller code that waits for the packets to be sent from the application via the Controller mode in the app.  This allows the rover to be driving, speeds to be changed, and set it into self driving mode  I also borrowed some code from the bleuart_cmdmode libary.  With this, I was able to send messages to the device connected to the bluetooth chip when the device was using the UART mode of the application.  This gives the user feedback on why the vehicle stopped. Notifying them they avoided a collision, and what the controls are to continue operating it. 
+ 
 # The Circuit
 
 # The Code
