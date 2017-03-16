@@ -130,11 +130,12 @@ I was able to successfully make a bluetooth controlled rover that had a mode whe
 ***
 
 # Sources
-The controller code example was borrowed from Adafruit's website. (https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/controller)
-The basicrover code came from the DF RobotShop rover shied instruction set (http://www.robotshop.com/media/files/pdf/dfrobotshop-rover-shield-user-guide.pdf)
+The controller code example was borrowed from [Adafruit's](https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/controller) website. Accessed on March 11th 2017.
 
+The basicrover code came from the [DF RobotShop](http://www.robotshop.com/media/files/pdf/dfrobotshop-rover-shield-user-guide.pdf) rover shied instruction set.  Accessed on March 4th 2017.
 
-
+The ultrasonic sensor code was from [Arduino's](http://playground.arduino.cc/Main/UltrasonicSensor) NewPing library. Accessed on March 10th 2017.
+[
 ***
 
 ***
